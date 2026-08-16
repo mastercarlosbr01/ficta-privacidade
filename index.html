@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ficta — Política de Privacidade</title>
+<meta name="description" content="Política de privacidade da extensão Ficta. Coleta zero: a extensão não faz requisições de rede.">
+<style>
+  :root { color-scheme: dark light; --bg:#0f172a; --sf:#1a2436; --bd:#2c3a52;
+          --tx:#e6edf6; --fr:#93a4bd; --ac:#06b6d4; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#fff; --sf:#f6f8fb; --bd:#dde3ec; --tx:#0f172a; --fr:#55637a; --ac:#0891b2; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:32px 20px 64px; background:var(--bg); color:var(--tx);
+         font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size:26px; margin:0 0 2px; letter-spacing:-.02em; }
+  h1 span { color: var(--ac); }
+  .sub { color:var(--fr); font-size:14px; margin:0 0 4px; }
+  .data { color:var(--fr); font-size:13px; margin:0 0 28px; }
+  h2 { font-size:18px; margin:34px 0 10px; padding-top:20px; border-top:1px solid var(--bd); }
+  h3 { font-size:15px; margin:22px 0 6px; color:var(--fr); }
+  p, li { margin:0 0 11px; }
+  ul { padding-left: 20px; }
+  code { font-family:ui-monospace,Consolas,monospace; font-size:.88em;
+         background:var(--sf); padding:1px 5px; border-radius:4px; }
+  a { color: var(--ac); }
+  .destaque { background:var(--sf); border:1px solid var(--bd); border-left:3px solid var(--ac);
+              border-radius:6px; padding:14px 16px; margin:18px 0; }
+  .destaque p:last-child { margin-bottom:0; }
+  table { width:100%; border-collapse:collapse; margin:14px 0; font-size:14px; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--bd); vertical-align:top; }
+  th { color:var(--fr); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.05em; }
+  footer { margin-top:44px; padding-top:18px; border-top:1px solid var(--bd);
+           color:var(--fr); font-size:13px; }
+  .idiomas { display:flex; gap:14px; font-size:14px; margin-bottom:26px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Fic<span>ta</span></h1>
+  <p class="sub">Política de Privacidade</p>
+  <p class="data">Versão 1.0 — vigente desde 16 de agosto de 2026</p>
+
+  <div class="idiomas">
+    <a href="#pt">Português</a>
+    <a href="#en">English</a>
+    <a href="#es">Español</a>
+  </div>
+
+  <!-- ============================================================ PT -->
+  <h2 id="pt">Português</h2>
+
+  <div class="destaque">
+    <p><strong>Resumo:</strong> a Ficta não coleta, não transmite e não vende
+    nenhum dado. A extensão não faz requisição de rede alguma — isso é imposto
+    pelo navegador, não apenas prometido.</p>
+  </div>
+
+  <h3>1. Quem é o responsável</h3>
+  <p>A extensão Ficta é desenvolvida e mantida por um desenvolvedor individual.
+  Contato: <a href="mailto:PREENCHER@exemplo.com">PREENCHER@exemplo.com</a>.</p>
+
+  <h3>2. Que dados são tratados</h3>
+  <p><strong>Nenhum dado pessoal é coletado.</strong> A extensão não recebe,
+  não armazena e não transmite informação sobre você, sobre sua navegação ou
+  sobre as páginas que você visita.</p>
+  <p>A única informação gravada são as suas próprias preferências de uso —
+  idioma da interface, estado, sexo, modo dos dados e se aplica máscara. Elas
+  ficam em <code>chrome.storage.local</code>, ou seja, apenas no seu
+  dispositivo. Não é usado <code>chrome.storage.sync</code>, justamente para
+  que nada seja replicado em servidores do Google. Desinstalar a extensão
+  apaga essas preferências.</p>
+
+  <h3>3. Os dados que a extensão gera</h3>
+  <p>Todos os dados preenchidos nos formulários são <strong>fictícios e
+  gerados por algoritmo</strong>, localmente, a partir de listas embutidas no
+  pacote da extensão. Não correspondem a pessoas reais e não vêm de base de
+  dados alguma.</p>
+  <p>No modo padrão, os endereços de e-mail usam domínios reservados pela IANA
+  (<code>example.com</code>, <code>.test</code>), conforme
+  <a href="https://www.rfc-editor.org/info/rfc2606/">RFC 2606</a> e
+  <a href="https://www.rfc-editor.org/rfc/rfc6761.html">RFC 6761</a>. Esses
+  domínios não podem ser registrados por ninguém, de modo que o endereço
+  gerado não pertence a pessoa alguma.</p>
+
+  <h3>4. Permissões e por que existem</h3>
+  <table>
+    <tr><th>Permissão</th><th>Para quê</th></tr>
+    <tr><td><code>activeTab</code></td><td>Escrever nos campos da aba que você está vendo, e somente após uma ação sua.</td></tr>
+    <tr><td><code>scripting</code></td><td>Injetar o preenchedor no momento em que você pede.</td></tr>
+    <tr><td><code>contextMenus</code></td><td>Oferecer o menu do botão direito.</td></tr>
+    <tr><td><code>storage</code></td><td>Guardar suas preferências, localmente.</td></tr>
+  </table>
+  <p>A extensão <strong>não</strong> declara <code>host_permissions</code> nem
+  content script automático: ela não tem acesso permanente a site nenhum e
+  nada é executado em páginas sem que você peça.</p>
+
+  <h3>5. Como isso é garantido</h3>
+  <p>A Content Security Policy do manifesto declara
+  <code>connect-src 'none'</code>. Na prática, o próprio Chrome bloqueia
+  qualquer tentativa de conexão de rede, mesmo que o código tentasse. Além
+  disso, o projeto roda uma auditoria automatizada que reprova a construção do
+  pacote caso o código contenha chamadas de rede, execução dinâmica de código
+  ou uso de <code>storage.sync</code>.</p>
+
+  <h3>6. Terceiros</h3>
+  <p>Não há serviços de terceiros, telemetria, analytics, publicidade ou
+  rastreadores. Nenhum dado é compartilhado com ninguém, porque nenhum dado
+  sai do seu navegador.</p>
+
+  <h3>7. Crianças</h3>
+  <p>A extensão é uma ferramenta de desenvolvimento e não se destina a
+  menores. Como não há coleta de dados, também não há tratamento de dados de
+  crianças ou adolescentes.</p>
+
+  <h3>8. Alterações</h3>
+  <p>Mudanças nesta política serão publicadas nesta mesma página, com a data
+  de vigência atualizada no topo.</p>
+
+  <!-- ============================================================ EN -->
+  <h2 id="en">English</h2>
+
+  <div class="destaque">
+    <p><strong>Summary:</strong> Ficta collects nothing, transmits nothing and
+    sells nothing. The extension makes no network requests at all — this is
+    enforced by the browser, not merely promised.</p>
+  </div>
+
+  <h3>1. Data we handle</h3>
+  <p><strong>No personal data is collected.</strong> The extension does not
+  receive, store or transmit information about you, your browsing or the pages
+  you visit.</p>
+  <p>The only stored information is your own preferences — interface language,
+  state, sex, data mode and formatting. They live in
+  <code>chrome.storage.local</code>, on your device only. We deliberately do
+  not use <code>chrome.storage.sync</code>, so nothing is replicated to
+  Google's servers. Uninstalling removes them.</p>
+
+  <h3>2. Generated data</h3>
+  <p>All values filled into forms are <strong>fictitious and generated
+  locally</strong> from lists bundled in the extension. They do not correspond
+  to real people and come from no database.</p>
+  <p>In the default mode, e-mail addresses use IANA-reserved domains
+  (<code>example.com</code>, <code>.test</code>) per RFC 2606 and RFC 6761.
+  Nobody can register those domains, so the generated address belongs to
+  no one.</p>
+
+  <h3>3. Permissions</h3>
+  <p><code>activeTab</code> to write into the tab you are looking at, only
+  after an explicit action; <code>scripting</code> to inject the filler on
+  demand; <code>contextMenus</code> for the right-click menu;
+  <code>storage</code> to remember your preferences locally.</p>
+  <p>The extension declares <strong>no</strong> <code>host_permissions</code>
+  and no automatic content script.</p>
+
+  <h3>4. How it is enforced</h3>
+  <p>The manifest's Content Security Policy declares
+  <code>connect-src 'none'</code>, so Chrome itself blocks any network
+  connection. An automated audit fails the build if the source contains
+  network calls, dynamic code execution or <code>storage.sync</code>.</p>
+
+  <h3>5. Third parties</h3>
+  <p>No third-party services, telemetry, analytics, advertising or trackers.
+  Nothing is shared, because nothing leaves your browser.</p>
+
+  <!-- ============================================================ ES -->
+  <h2 id="es">Español</h2>
+
+  <div class="destaque">
+    <p><strong>Resumen:</strong> Ficta no recopila, no transmite ni vende
+    ningún dato. La extensión no realiza ninguna petición de red — esto lo
+    impone el navegador, no es solo una promesa.</p>
+  </div>
+
+  <h3>1. Datos tratados</h3>
+  <p><strong>No se recopila ningún dato personal.</strong> La extensión no
+  recibe, no almacena ni transmite información sobre usted, su navegación o
+  las páginas que visita.</p>
+  <p>Lo único que se guarda son sus preferencias — idioma, estado, sexo, modo
+  de datos y formato — en <code>chrome.storage.local</code>, únicamente en su
+  dispositivo. No se usa <code>chrome.storage.sync</code>, para que nada se
+  replique en servidores de Google.</p>
+
+  <h3>2. Datos generados</h3>
+  <p>Todos los valores son <strong>ficticios y generados localmente</strong> a
+  partir de listas incluidas en la extensión. No corresponden a personas
+  reales. En el modo predeterminado, los correos usan dominios reservados por
+  la IANA (RFC 2606 y RFC 6761), que nadie puede registrar.</p>
+
+  <h3>3. Permisos</h3>
+  <p><code>activeTab</code>, <code>scripting</code>,
+  <code>contextMenus</code> y <code>storage</code>. La extensión
+  <strong>no</strong> declara <code>host_permissions</code> ni content script
+  automático.</p>
+
+  <h3>4. Terceros</h3>
+  <p>Sin servicios de terceros, telemetría, analítica, publicidad ni
+  rastreadores.</p>
+
+  <footer>
+    Ficta — dados de teste brasileiros coerentes. Esta página é a política de
+    privacidade oficial da extensão publicada na Chrome Web Store.
+  </footer>
+</main>
+</body>
+</html>
