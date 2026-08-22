@@ -41,7 +41,7 @@
 <main>
   <h1>Fic<span>ta</span></h1>
   <p class="sub">Política de Privacidade</p>
-  <p class="data">Versão 1.0 — vigente desde 16 de agosto de 2026</p>
+  <p class="data">Versão 1.1 — vigente desde 19 de agosto de 2026</p>
 
   <div class="idiomas">
     <a href="#pt">Português</a>
@@ -99,7 +99,24 @@
   content script automático: ela não tem acesso permanente a site nenhum e
   nada é executado em páginas sem que você peça.</p>
 
-  <h3>5. Como isso é garantido</h3>
+  <h3>5. Preenchimento automático por site</h3>
+  <p>A extensão não recebe acesso a site algum quando é instalada. Se você
+  quiser que um formulário seja preenchido sozinho ao abrir, ative a opção
+  <em>"Preencher ao abrir este site"</em> no menu da extensão: o Chrome vai
+  pedir a autorização <strong>apenas daquele domínio</strong>, e é você quem
+  concede.</p>
+  <p>Só a partir dessa autorização um script passa a ser registrado para
+  aquele endereço. Em qualquer site que você não autorizou, nenhum script da
+  extensão é executado. Você pode revogar a qualquer momento, desligando a
+  opção no menu ou pelo painel de extensões do Chrome — nos dois casos o
+  registro é desfeito na hora.</p>
+  <p>Nesse modo o preenchimento é deliberadamente conservador: ele escreve
+  apenas em <strong>campos vazios</strong>, para não apagar o que você
+  digitou, e <strong>nunca escreve em campo de senha</strong>.</p>
+  <p>O acesso concedido serve exclusivamente para escrever valores fictícios
+  nos campos daquele site. Nada é lido, guardado ou enviado.</p>
+
+  <h3>6. Como isso é garantido</h3>
   <p>A Content Security Policy do manifesto declara
   <code>connect-src 'none'</code>. Na prática, o próprio Chrome bloqueia
   qualquer tentativa de conexão de rede, mesmo que o código tentasse. Além
@@ -107,17 +124,17 @@
   pacote caso o código contenha chamadas de rede, execução dinâmica de código
   ou uso de <code>storage.sync</code>.</p>
 
-  <h3>6. Terceiros</h3>
+  <h3>7. Terceiros</h3>
   <p>Não há serviços de terceiros, telemetria, analytics, publicidade ou
   rastreadores. Nenhum dado é compartilhado com ninguém, porque nenhum dado
   sai do seu navegador.</p>
 
-  <h3>7. Crianças</h3>
+  <h3>8. Crianças</h3>
   <p>A extensão é uma ferramenta de desenvolvimento e não se destina a
   menores. Como não há coleta de dados, também não há tratamento de dados de
   crianças ou adolescentes.</p>
 
-  <h3>8. Alterações</h3>
+  <h3>9. Alterações</h3>
   <p>Mudanças nesta política serão publicadas nesta mesma página, com a data
   de vigência atualizada no topo.</p>
 
@@ -157,17 +174,29 @@
   <p>The extension declares <strong>no</strong> <code>host_permissions</code>
   and no automatic content script.</p>
 
-  <h3>4. How it is enforced</h3>
+  <h3>4. Per-site automatic filling</h3>
+  <p>The extension gets access to no site when installed. If you want a form
+  filled on page load, turn on <em>"Fill when this site opens"</em> in the
+  extension menu: Chrome then asks for permission <strong>for that domain
+  only</strong>, and you are the one granting it.</p>
+  <p>Only after that grant is a script registered for that address. On any
+  site you did not authorize, no script of the extension runs. You can revoke
+  at any time, and the registration is undone immediately.</p>
+  <p>In this mode filling is deliberately conservative: it writes only into
+  <strong>empty fields</strong>, so it never erases what you typed, and it
+  <strong>never writes into a password field</strong>.</p>
+
+  <h3>5. How it is enforced</h3>
   <p>The manifest's Content Security Policy declares
   <code>connect-src 'none'</code>, so Chrome itself blocks any network
   connection. An automated audit fails the build if the source contains
   network calls, dynamic code execution or <code>storage.sync</code>.</p>
 
-  <h3>5. Third parties</h3>
+  <h3>6. Third parties</h3>
   <p>No third-party services, telemetry, analytics, advertising or trackers.
   Nothing is shared, because nothing leaves your browser.</p>
 
-  <h3>6. Contact</h3>
+  <h3>7. Contact</h3>
   <p>Ficta is developed and maintained by an individual developer. For privacy
   questions, data-subject requests or support:
   <a href="mailto:mastercarlosbr@gmail.com">mastercarlosbr@gmail.com</a>.</p>
@@ -202,11 +231,23 @@
   <strong>no</strong> declara <code>host_permissions</code> ni content script
   automático.</p>
 
-  <h3>4. Terceros</h3>
+  <h3>4. Relleno automático por sitio</h3>
+  <p>La extensión no recibe acceso a ningún sitio al instalarse. Si desea que
+  un formulario se rellene al abrir, active <em>"Rellenar al abrir este
+  sitio"</em> en el menú: Chrome pedirá autorización <strong>solo de ese
+  dominio</strong>, y es usted quien la concede.</p>
+  <p>Solo tras esa autorización se registra un script para esa dirección. En
+  cualquier sitio no autorizado, ningún script de la extensión se ejecuta.
+  Puede revocarla en cualquier momento y el registro se deshace al instante.</p>
+  <p>En ese modo el relleno es deliberadamente conservador: escribe únicamente
+  en <strong>campos vacíos</strong> y <strong>nunca en un campo de
+  contraseña</strong>.</p>
+
+  <h3>5. Terceros</h3>
   <p>Sin servicios de terceros, telemetría, analítica, publicidad ni
   rastreadores.</p>
 
-  <h3>5. Contacto</h3>
+  <h3>6. Contacto</h3>
   <p>Ficta es desarrollada y mantenida por un desarrollador individual. Para
   consultas sobre privacidad, ejercicio de derechos o soporte:
   <a href="mailto:mastercarlosbr@gmail.com">mastercarlosbr@gmail.com</a>.</p>
